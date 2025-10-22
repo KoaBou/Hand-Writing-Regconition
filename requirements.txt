@@ -1,2 +1,6 @@
 pytesseract
 tesseract-ocr
+torch 
+torchvision 
+timm 
+transformers
