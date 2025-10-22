@@ -6,7 +6,7 @@ import pytesseract
 import cv2
 import time
 
-img = cv2.imread('data/cccd.png', cv2.IMREAD_GRAYSCALE)
+img = cv2.imread('data/phieukham.png', cv2.IMREAD_GRAYSCALE)
 
 start_time = time.time()
 text = pytesseract.image_to_string(img, lang='vie')
